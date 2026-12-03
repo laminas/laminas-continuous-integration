@@ -17,6 +17,6 @@ jobs:
         uses: "actions/checkout@3df4ab11eba7bda6032a0b82a6bb43b11571feac" # v4
 
       - name: "Run ShellCheck"
-        uses: "reviewdog/action-shellcheck@v1"
+        uses: "reviewdog/action-shellcheck@39385a63cdff3dd57980aa2de7b02d88b9c5a2c8" # v1
         with:
           fail_on_error: true
